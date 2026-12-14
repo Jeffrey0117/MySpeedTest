@@ -9,6 +9,12 @@
     "build": "npm run build",
     "deploy": "git push"
   },
+  "box": {
+    "node": "22",
+    "build": "npm run build",
+    "built": "dist",
+    "start": "node server.js"
+  },
   "offers": [
     {
       "id": "get_targets",
